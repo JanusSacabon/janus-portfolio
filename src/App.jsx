@@ -6,20 +6,17 @@ const NAV_LINKS = [
   { href: "#skills",         label: "Skills" },
   { href: "#experience",     label: "Experience" },
   { href: "#education",      label: "Education" },
-  { href: "#project",        label: "Project" },
+  { href: "#project",        label: "Projects" },
   { href: "#certifications", label: "Certifications" },
 ];
 
 const SKILLS = [
-  { cat: "Networking",         items: "LAN/WAN, TCP/IP, VLAN, VPN, DHCP, DNS, NAT, ACLs",                icon: "🌐" },
-  { cat: "Protocols",          items: "OSPF, EIGRP, BGP, STP, RIP",                                       icon: "📡" },
-  { cat: "Cisco Technologies", items: "Cisco IOS, Packet Tracer, Catalyst switches, routers",             icon: "🔀" },
-  { cat: "Tools",              items: "Wireshark, GNS3, SecureCRT, PuTTY",                                icon: "🛠️" },
-  { cat: "Operating Systems",  items: "Windows Server, Linux (Ubuntu, CentOS), Switch Engine (Extreme)",  icon: "💻" },
-  { cat: "Scripting",          items: "Python, C++, HTML, CSS",                                           icon: "⌨️" },
-  { cat: "Electronics & HW",   items: "Circuit design & analysis, PCB design, fusion splicing",           icon: "⚡" },
-  { cat: "Office Suites",      items: "Microsoft Office, Google Workspace",                               icon: "📋" },
-  { cat: "Soft Skills",        items: "Problem-solving, teamwork, communication, time management",        icon: "🤝" },
+  { cat: "Routing & Switching",    items: "TCP/IP, LAN/WAN, VLANs, 802.1Q Trunking, Inter-VLAN Routing, STP, EtherChannel (LACP), Port Security, OSPF, EIGRP, BGP, FHRP (HSRP/VRRP)", icon: "🌐" },
+  { cat: "Security, WAN & Wi-Fi",  items: "SD-WAN, NAT, ACLs, DHCP, DNS, IPsec/SSL/GRE VPNs, Wireless (802.11, SSID/VLAN mapping, RF), SNMP, Syslog, NTP, NetFlow",                    icon: "🛡️" },
+  { cat: "Network Platforms",      items: "Fortinet FortiGate, FortiClient VPN, Extreme Networks Switch Engine & PlatformONE, Cisco IOS, Cradlepoint, Peplink, Sophos, pfSense, Ubuntu Linux", icon: "🔀" },
+  { cat: "Automation & Linux",     items: "Python, Netmiko, Ansible, REST APIs (JSON/YAML), RESTCONF/NETCONF, Git/GitHub, Docker & Docker Compose, Linux CLI/Bash, SSH, AI Coding Agents",     icon: "⚙️" },
+  { cat: "Tools & Operations",     items: "Wireshark, GNS3, OTOBO, SecureCRT, PuTTY, Network Monitoring, IP Address Management, Incident Troubleshooting, Fiber Deployment Coordination",      icon: "🛠️" },
+  { cat: "Electronics & Hardware", items: "Optical Fiber Fusion Splicing, Circuit Design & Analysis, PCB Design, Raspberry Pi, YOLOv11 / Computer Vision",                                  icon: "⚡" },
 ];
 
 const CERTS = [
@@ -29,7 +26,7 @@ const CERTS = [
     date:   "February 2026",
     detail: "Cisco ID: CSCO15040742 · Valid through Feb 16, 2029",
     badge:  "CCNA",
-     logo:   "/cisco.png",  
+    logo:   "/cisco.png",
   },
   {
     name:   "Licensed Electronics Engineer",
@@ -46,6 +43,14 @@ const CERTS = [
     detail: "Valid through Sep 08, 2029",
     badge:  "PRC",
     logo:   "/prc.png",
+  },
+  {
+    name:   "CCNP Enterprise Training Program (ENCOR 350-401 & ENARSI 300-410)",
+    issuer: "RivanCyber Training Institute Inc.",
+    date:   "June – July 2026",
+    detail: "Completed hands-on training in enterprise network architecture, advanced routing (OSPF, EIGRP, BGP) and switching, VPNs, network security, assurance, automation fundamentals, and troubleshooting.",
+    badge:  "CCNP",
+    logo:   "/rivan.png",
   },
   {
     name:   "CCNA 200-301 Training Bootcamp",
@@ -283,14 +288,14 @@ export default function Portfolio() {
               <p className="hero-eyebrow">Network Engineer · CCNA Certified · ECE</p>
               <h1>Janus Xavier<br />R. Sacabon</h1>
               <p className="hero-contact">
-                <span>Mandaluyong City, Metro Manila</span>
+                <span>Taguig City, Metro Manila</span>
                 <span className="sep" aria-hidden="true">·</span>
                 <a href="tel:+639661509076">+63 966 150 9076</a>
                 <span className="sep" aria-hidden="true">·</span>
                 <a href="mailto:jxsacabon@gmail.com">jxsacabon@gmail.com</a>
               </p>
               <p className="subtitle">
-                CCNA-Certified Network Engineer and Licensed Electronics Engineer with hands-on experience managing and deploying infrastructure across 200+ store locations nationwide.
+                CCNA-certified Network Engineer and Licensed Electronics Engineer managing enterprise firewalls, SD-WAN, switching, wireless, and multi-ISP WAN connectivity across 200+ retail branches while building repeatable network automations.
               </p>
               <ul className="highlight-list">
                 <li>Licensed Electronics Engineer · valid through September 2029</li>
@@ -302,7 +307,7 @@ export default function Portfolio() {
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
                 </a>
                 <a className="btn btn-outline" href="https://linkedin.com/in/jxsacabon" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            
+                <a className="btn btn-outline" href="https://github.com/JanusSacabon" target="_blank" rel="noopener noreferrer">GitHub</a>
               </div>
             </div>
             <div className="hero-photo-wrap hero-photo-animate">
@@ -322,12 +327,12 @@ export default function Portfolio() {
         {/* About */}
         <Section id="about" title="Professional Summary">
           <p className="about-text">
-            CCNA-Certified Network Engineer with expertise in routing, switching, and network
-            operations gained through Cisco-based training and real-world enterprise experience.
-            Experienced in network documentation, troubleshooting, and infrastructure support in
-            fiber and enterprise contexts. Comfortable with enterprise protocols, monitoring, and
-            Cisco device configuration, with a focus on reliability, operations support, and
-            infrastructure deployment.
+            CCNA-certified Network Engineer and Licensed Electronics Engineer managing enterprise
+            firewalls, SD-WAN, switching, wireless, and multi-ISP WAN connectivity across 200+
+            retail branches. Owns end-to-end network operations from physical branch deployments,
+            fiber/ISP turnups, and hardware evaluation to remote administration and incident
+            resolution. Combines enterprise networking with programming and AI-assisted automation
+            workflows to build repeatable, lower-error network configurations.
           </p>
         </Section>
           <div className="section-divider"></div>
@@ -346,19 +351,24 @@ export default function Portfolio() {
       sub="Power Mac Center Inc."
       meta="March 2026 – Present"
       bullets={[
-        "Monitored and supported network operations for corporate offices and 200+ stores nationwide.",
-        "Configured and deployed network infrastructure for multiple store locations.",
-        "Managed network devices through Cloud and SD-WAN.",
+        "Deployed end-to-end network infrastructure for 5 new retail branches and temporary business events, covering HQ pre-staging, rack-and-stack, patch cabling, and pre-launch cutover testing (Wi-Fi and ISP-to-cellular failover).",
+        "Configure and maintain FortiGate firewalls across 200+ branches, covering VLAN segmentation (branch, CCTV, staff, guest), firewall policies, SD-WAN SLA failover, IPsec and FortiClient VPNs, NAT/routing, firmware upgrades, and packet-sniffer diagnostics.",
+        "Configure and monitor Extreme Networks switches and wireless APs in Extreme PlatformONE, managing tagged/untagged VLANs, SSID-to-VLAN mapping, RF checks, AP onboarding, firmware upgrades, and config backups.",
+        "Manage multi-ISP branch WAN connectivity and Cradlepoint cellular failover gateways, coordinating telco circuit applications, site surveys, fiber installations, and activations.",
+        "Administer remote branch firewalls and switches over FortiClient VPN via site-specific loopback addressing, and maintain site IP allocation and loopback documentation.",
+        "Resolve branch incidents and service requests in OTOBO — isolating WAN outages for telco escalation, fixing endpoint VLAN and policy issues, restoring VPN tunnels, and executing RMA hardware swaps from config backups.",
+        "Standardized staging templates and tested Python, Netmiko, and Ansible scripts against staging and lab switches to automate repeatable configuration pushes.",
+        "Evaluated and configured Peplink routers and Sophos appliances running pfSense as alternative branch WAN and firewall platforms.",
       ]}
     />
     <TimelineItem
       title="Intern — Network Operations Center"
       sub="DCTV Cable Network Broadband Services Inc."
-      meta="June 2024 - July 2024"
+      meta="June 2024 – July 2024"
       bullets={[
-        "Built and updated network graphs for new client installations, enabling accurate traffic monitoring and faster troubleshooting for the NOC team.",
-        "Performed optical fiber fusion splicing on live and test cables, achieving low-loss connections that supported network reliability and service expansion.",
-        "Conducted hands-on diagnostics in the server room, assisting in testing, maintaining, and repairing optical fiber amplifiers and related network equipment.",
+        "Built and updated client traffic graphs for new installations to track link utilization and isolate faults in the NOC.",
+        "Performed optical fiber fusion splicing on live and test cables to meet low-loss link specifications.",
+        "Tested, maintained, and repaired optical fiber amplifiers and server-room network hardware during hands-on diagnostics.",
       ]}
       isLast
     />
@@ -385,30 +395,53 @@ export default function Portfolio() {
   </div>
 </Section>
           <div className="section-divider"></div>
-        {/* Project */}
-        <Section id="project" title="Featured Project">
-          <div className="project-card">
-            <div className="project-header">
-              <div className="project-tag">Capstone · 2025</div>
-              <h3 className="project-title">
-                Prediction of Hatching Time of Chicken Eggs Using Machine Learning
-              </h3>
+        {/* Projects */}
+        <Section id="project" title="Projects">
+          <div style={{ display: "flex", flexDirection: "column", gap: "1.4rem" }}>
+            <div className="project-card">
+              <div className="project-header">
+                <div className="project-tag">Network Automation · 2026</div>
+                <h3 className="project-title">
+                  Switch Configuration Automation (Netmiko &amp; Ansible)
+                </h3>
+              </div>
+              <div className="project-body">
+                <ul className="list">
+                  <li>
+                    Built and tested <strong>Python, Netmiko, and Ansible</strong> playbooks using
+                    AI-assisted workflows to push repeatable configurations to{" "}
+                    <strong>Extreme Networks switches</strong>, including VLANs, VLAN IP interfaces,
+                    trunk/access ports, and interface naming.
+                  </li>
+                </ul>
+                <div className="project-chips">
+                  {["Python", "Netmiko", "Ansible", "Extreme Networks", "AI-Assisted Workflows"].map((t) => (
+                    <span key={t} className="chip">{t}</span>
+                  ))}
+                </div>
+              </div>
             </div>
-            <div className="project-body">
-              <ul className="list">
-                <li>
-                  Developed an AI-powered candling system using YOLOv11 on custom annotated
-                  datasets, achieving <strong>74.89% prediction accuracy</strong>.
-                </li>
-                <li>
-                  Designed and built a functional device around a <strong>Raspberry Pi 4 Model B</strong> for
-                  real-time imaging, on-device inference, and LCD-based predictions.
-                </li>
-              </ul>
-              <div className="project-chips">
-                {["YOLOv11", "Raspberry Pi 4B", "Python", "TensorFlow", "Custom Dataset"].map((t) => (
-                  <span key={t} className="chip">{t}</span>
-                ))}
+
+            <div className="project-card">
+              <div className="project-header">
+                <div className="project-tag">Capstone · 2025</div>
+                <h3 className="project-title">
+                  Prediction of Hatching Time of Chicken Eggs Using Machine Learning
+                </h3>
+              </div>
+              <div className="project-body">
+                <ul className="list">
+                  <li>
+                    Built a real-time candling device on a <strong>Raspberry Pi 4 Model B</strong>{" "}
+                    running a custom-trained <strong>YOLOv11</strong> model (
+                    <strong>74.89% prediction accuracy</strong>) with LCD-based prediction display.
+                  </li>
+                </ul>
+                <div className="project-chips">
+                  {["YOLOv11", "Raspberry Pi 4B", "Python", "Computer Vision", "Custom Dataset"].map((t) => (
+                    <span key={t} className="chip">{t}</span>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
@@ -426,7 +459,7 @@ export default function Portfolio() {
       {/* Footer */}
       <footer className="container footer">
         <p className="footer-name">Janus Xavier R. Sacabon</p>
-        <p>Mandaluyong City, Metro Manila</p>
+        <p>Taguig City, Metro Manila</p>
         <p>
           <a href="tel:+639661509076">+63 966 150 9076</a>
           <span className="sep"> · </span>
